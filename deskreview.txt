@@ -1,1 +1,1 @@
-include weekly practice
+include weekly practice.
